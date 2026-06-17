@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>World Cup Vote</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="hero">
+    <div class="overlay">
+        <h1>🏆 FIFA World Cup 2026</h1>
+        <p>Vote for your champion and follow every match.</p>
+
+        <div class="nav-buttons">
+            <a href="#vote" class="btn">Vote Now</a>
+            <a href="#counter" class="btn">Live Votes</a>
+            <a href="#matches" class="btn">Matches</a>
+        </div>
+    </div>
+
+    <img src="trophy.png" alt="World Cup Trophy" class="trophy">
+</header>
+
+<div id="vote"></div>
+
+<h1 class="title">🏆 FIFA World Cup Fan Vote</h1>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/17/2026_FIFA_World_Cup_emblem.svg/250px-2026_FIFA_World_Cup_emblem.svg.png">
+    </div>
+    <a href="#vote"></a>
+
+    <div class="card">
+
+        <h2>Who will win?</h2>
+
+        <button>🇦🇷 Argentina</button>
+        <button>🇵🇹 Portugal</button>
+        <button>🇧🇷 Brazil</button>
+        <button>🇫🇷 France</button>
+
+        <br>
+        
+        <button class="vote" onclick="vote()"><b>Vote</b></button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/17/2026_FIFA_World_Cup_emblem.svg/250px-2026_FIFA_World_Cup_emblem.svg.png">
+    </div>
+
+</div>
+
+<div id="counter"></div>
+
+<h2 class="title1">Comunity prodictions</h2>
+
+<div class="team argentina">
+    <button onclick="vote('argentina')">🇦🇷 Argentina</button>
+    <span id="argentinaCount">0</span>
+</div>
+
+<div class="team portugal">
+    <button onclick="vote('portugal')">🇵🇹 Portugal</button>
+    <span id="portugalCount">0</span>
+</div>
+
+<div class="team brazil">
+    <button onclick="vote('brazil')">🇧🇷 Brazil</button>
+    <span id="brazilCount">0</span>
+</div>
+
+<div class="team france">
+    <button onclick="vote('france')">🇫🇷 France</button>
+    <span id="franceCount">0</span>
+</div>
+
+<p id="msg"></p>
+
+<div id="matches"></div>
+
+<div style="text-align:center; margin-top:30px;">
+    <button class="matches-btn" onclick="openMatches()">
+        📅 Matches
+    </button>
+
+
+<script>
+function openMatches() {
+    window.open("https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/scores-fixtures?country=&wtw-filter=ALL", "_blank");
+}
+</script>
+</div>
+
+<footer style="text-align:center; padding:30px;">
+    <a href="#top"
+       style="
+       background:#ffd700;
+       color:black;
+       padding:15px 80px;
+       text-decoration:none;
+       border-radius:50px;
+       font-weight:bold;
+       font-size:20px;
+       display:inline-block;">
+       ↑ Back to Top
+    </a>
+</footer>
+
+ <footer class="footer">
+        <p>&copy; FIFA 2026 World Cup Oficial</p>
+    </footer>
+</body>
+</html>
